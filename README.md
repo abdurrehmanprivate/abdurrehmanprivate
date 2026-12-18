@@ -1,62 +1,115 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Abdur%20Rehman&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SOC%20Analyst%20%26%20Security%20Engineer&descSize=22&descAlignY=60" alt="Abdur Rehman, SOC Analyst and Security Engineer" width="100%"/>
+<img src="./assets/banner.svg" alt="Abdur Rehman, SOC Analyst and Security Engineer" width="100%"/>
 
-<a href="https://github.com/abdurrehmanprivate">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00E5A0&center=true&vCenter=true&width=720&lines=Detection+Engineering+%7C+SIEM+%7C+SOAR;Building+an+Agentic+AI+SOC;Digital+Forensics+%26+Reverse+Engineering;Blue+team+mindset%2C+red+team+experience" alt="Typing animation"/>
+<a href="https://abdur-rehman.me">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00E5A0&center=true&vCenter=true&width=720&lines=Building+an+Agentic+AI+SOC;Turning+raw+logs+into+detections;Blue+team+mindset%2C+red+team+experience;Forensics+%26+security+automation" alt="Typing animation"/>
 </a>
 
 <br/>
 
-[![Website](https://img.shields.io/badge/Portfolio-abdur--rehman.me-00E5A0?style=for-the-badge&logo=googlechrome&logoColor=black)](https://abdur-rehman.me)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abdur--rehman.me-00E5A0?style=for-the-badge&logo=googlechrome&logoColor=black)](https://abdur-rehman.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdur-rehman-profile)
 [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdurrehmanprivate@gmail.com)
-![Location](https://img.shields.io/badge/Islamabad-Pakistan-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
 
----
+<br/>
 
-## 👋 About me
+```console
+abdur@soc:~$ whoami
+Abdur Rehman, SOC Analyst & Security Engineer, Islamabad
 
-BS Cybersecurity graduate from **FAST-NUCES (June 2026)**. I work across the blue-team stack: **SIEM engineering, detection pipelines, SOAR automation and digital forensics**, backed by red-team experience, so I know what attackers actually do and can build detections around it.
+abdur@soc:~$ cat about.txt
+BS Cybersecurity, FAST-NUCES (June 2026).
+I live on the blue-team side: SIEM engineering, detection pipelines,
+SOAR automation and digital forensics. A stint in red teaming taught me
+what attackers actually do, so I build detections around real behaviour.
 
-- 🛡️ SOC Analyst Intern at **LMKR** (Halliburton-affiliated), summer 2026
-- 🧠 Built **SOCentriq**, an agentic AI SOC platform, as my Final Year Project with SnSkies
-- 🎓 Dean's Honor List (Spring 2025 and Spring 2026) and Teaching Assistant for 300+ students
-- 🔬 Currently deepening: detection engineering, security automation and DFIR
+abdur@soc:~$ ls ~/focus
+detection-engineering/   soc-automation/   dfir/   agentic-soc/
+
+abdur@soc:~$ echo $GOAL
+Detect early. Automate the boring parts. Learn from every incident.
+```
 
 <br/>
 
-## 🚀 Featured projects
+## 🧰 Arsenal
+
+**🛡️ Detect and respond**
+
+![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat-square)
+![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white)
+![Logstash](https://img.shields.io/badge/Logstash-00A9E5?style=flat-square&logo=logstash&logoColor=white)
+![Zeek](https://img.shields.io/badge/Zeek-F28C28?style=flat-square)
+![TheHive](https://img.shields.io/badge/TheHive-F5A623?style=flat-square)
+![Shuffle SOAR](https://img.shields.io/badge/Shuffle%20SOAR-6C47FF?style=flat-square)
+![MISP](https://img.shields.io/badge/MISP-1E88E5?style=flat-square)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-C8102E?style=flat-square)
+
+**🔬 Forensics and reverse engineering**
+
+![Autopsy](https://img.shields.io/badge/Autopsy-2D3E50?style=flat-square)
+![FTK Imager](https://img.shields.io/badge/FTK%20Imager-455A64?style=flat-square)
+![Belkasoft](https://img.shields.io/badge/Belkasoft-D32F2F?style=flat-square)
+![Ghidra](https://img.shields.io/badge/Ghidra-B71C1C?style=flat-square)
+![WinDbg](https://img.shields.io/badge/WinDbg-0078D6?style=flat-square&logo=windows&logoColor=white)
+![x86-64 ASM](https://img.shields.io/badge/x86--64%20ASM-37474F?style=flat-square)
+
+**⚔️ Offensive**
+
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Pentesting](https://img.shields.io/badge/Penetration%20Testing-8E0000?style=flat-square)
+![OWASP](https://img.shields.io/badge/OWASP%20Top%2010-000000?style=flat-square&logo=owasp&logoColor=white)
+![API Security](https://img.shields.io/badge/API%20Security-3F51B5?style=flat-square)
+
+**💻 Build**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+<br/>
+
+## 🚀 Things I've built
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🛰️ [SOCentriq](https://github.com/abdurrehmanprivate/SOCentriq)
-**Agentic AI Security Operations Center** (Final Year Project)
+**An agentic AI Security Operations Center** (Final Year Project)
 
-End-to-end platform for autonomous threat detection, telemetry enrichment, threat-graph correlation and human-in-the-loop reinforcement learning.
+Autonomous threat detection, telemetry enrichment, threat-graph correlation and human-in-the-loop reinforcement learning, in one platform.
 
-- 8-layer Logstash pipeline expands raw events from ~15 to 160+ enriched fields (GeoIP, STIX 2.1 IOCs)
-- Dynamic login anomaly scoring with AI incident summaries
-- Phishing campaign correlation with Neo4j and Milvus
-- Analyst feedback trains an offline RL policy that tunes alert thresholds
+- 8-layer Logstash pipeline: ~15 raw fields become 160+ enriched ones
+- Login anomaly scoring with AI incident summaries
+- Phishing campaigns linked across hosts with Neo4j and Milvus
+- Analyst feedback trains an RL policy that tunes alert thresholds
 
-`Wazuh` `Zeek` `Logstash` `MISP` `Neo4j` `Milvus` `LLaMA 3.1` `React`
+`Wazuh` `Zeek` `Logstash` `MISP` `Neo4j` `Milvus` `React`
 
 </td>
 <td width="50%" valign="top">
 
 ### 🔐 [De-Pwned](https://github.com/abdurrehmanprivate/de-pwned-registry)
-**Decentralized breach registry** (Web3 alternative to Have I Been Pwned)
+**A decentralized "Have I Been Pwned"**
 
-Emails are hashed with SHA-256 in the browser, and only the hash ever reaches the Ethereum smart contract. No raw credentials are stored or transmitted.
+Emails are hashed in your browser and only the hash ever touches the Ethereum smart contract. No raw credentials are stored or sent anywhere.
 
-- Immutable Solidity registry with permissionless reporting
-- MetaMask integration for researchers and a live breach feed
-- Python threat-intel seeder simulating a dark web leak
+- Immutable Solidity breach registry
+- Permissionless reporting through MetaMask
+- Python seeder that simulates a dark web leak
 
 `Solidity` `Hardhat` `Ethers.js` `React` `Web3.py`
 
@@ -66,28 +119,24 @@ Emails are hashed with SHA-256 in the browser, and only the hash ever reaches th
 <td width="50%" valign="top">
 
 ### 🤖 Automation Bliss
-**Custom SOAR platform**
+**A custom SOAR platform**
 
-Shuffle integrated with TheHive to automate incident response. Python playbooks handle alert enrichment, MISP threat-intel lookups and automated containment, cutting time to respond on routine SOC tasks.
-
-`Shuffle` `TheHive` `MISP` `Python`
+Shuffle plus TheHive, with Python playbooks for alert enrichment, MISP lookups and automated containment, so routine incidents resolve faster.
 
 </td>
 <td width="50%" valign="top">
 
-### 📡 SIEM Stack Deployment
-**Monitoring and compliance**
+### 📡 SIEM Stack
+**Hybrid-infrastructure monitoring**
 
-Full Wazuh SIEM with Logstash for centralized monitoring across hybrid infrastructure, custom detection rules and dashboards, and a PostgreSQL evidence-tracking system behind strict firewall and ACL controls.
-
-`Wazuh` `Logstash` `PostgreSQL` `Detection Rules`
+Wazuh and Logstash deployment with custom detection rules, dashboards and a PostgreSQL evidence tracker behind strict firewall and ACL controls.
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>How SOCentriq works (pipeline overview)</b></summary>
+<summary><b>🧠 How SOCentriq thinks (pipeline)</b></summary>
 
 ```mermaid
 flowchart LR
@@ -100,65 +149,39 @@ flowchart LR
 
 </details>
 
-More: [portfolio site source](https://github.com/abdurrehmanprivate/abdurrehmanprivate.github.io) (Next.js, Tailwind, React Three Fiber threat-map globe).
+Also: a [portfolio site](https://github.com/abdurrehmanprivate/abdurrehmanprivate.github.io) with a 3D threat-map globe and a live SOC event stream (Next.js, Tailwind, React Three Fiber).
 
 <br/>
 
-## 💼 Experience
+## 🗺️ Field notes
 
-| When | Role | Where |
-|------|------|-------|
-| Jul to Aug 2026 | **SOC Analyst Intern**: alert triage, SIEM analysis, incident documentation and escalation in a live enterprise SOC | LMKR (Halliburton-affiliated) |
-| Jul to Sep 2025 | **Cybersecurity Intern, SecOps**: L1 SOC workflows on hybrid cloud with Wazuh, Logstash ingestion pipelines, vulnerability scan tracking | SNSKIES |
-| Jun to Aug 2025 | **Red Teaming Intern**: penetration testing across client networks, Python tooling for automated recon and vulnerability assessment | ITSOLERA |
-| Aug 2024 to Jun 2026 | **Lab Demonstrator / Teaching Assistant**: Computer Networks, Network Security, Digital Forensics, Ethical Hacking, Data Structures (300+ students) | FAST-NUCES |
+- 🛡️ **LMKR** (Halliburton-affiliated): SOC Analyst Intern, live enterprise alert triage and escalation
+- 📡 **SNSKIES**: SecOps intern on Wazuh and Logstash pipelines, L1 SOC workflows
+- ⚔️ **ITSOLERA**: red teaming intern, pentests and Python recon tooling
+- 🎓 **FAST-NUCES**: lab TA for Networks, Network Security, Forensics and Ethical Hacking, 300+ students mentored, Dean's Honor List twice
 
 <br/>
 
-## 🧰 Toolbox
+## 🏅 Certified
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,react,nodejs,postgres,neo4j,docker,aws,linux,kali,git,githubactions,flask,tailwind,nextjs,solidity,hardhat&perline=10" alt="Tech stack icons"/>
-
-</div>
-
-| Area | Tools |
-|------|-------|
-| **Detection and response** | Wazuh, OpenSearch, Logstash, Filebeat, Zeek, TheHive, Shuffle SOAR |
-| **Threat intelligence** | MISP, STIX 2.1, AbuseIPDB, MITRE ATT&CK, Neo4j, Milvus |
-| **Forensics and reverse engineering** | Autopsy, FTK Imager, Sleuth Kit, Belkasoft, Ghidra, WinDbg, x86-64 assembly |
-| **Offensive security** | Kali Linux, penetration testing, network recon, OWASP Top 10, API security |
-| **Engineering and cloud** | Python, C++, Solidity, React, Node.js, PostgreSQL, AWS, Docker, CI/CD |
-
-<br/>
-
-## 🏅 Certifications
-
-- **Certified in Cybersecurity (CC)**, ISC2 (2025)
-- **AWS Academy Graduate: Microservices and CI/CD Pipeline Builder** ([verify](https://www.credly.com/go/inQbHoI9)), Dec 2025
-- **API Security Fundamentals '25**, APIsec University ([verify](https://www.credly.com/badges/e8878873-3e8a-4ce2-8c4e-90e7bcda274e)), Jan 2026
-- **Windows Forensics with Belkasoft**, Belkasoft (100% on the final exam), Feb 2025
-- **BelkaGPT: Effective AI in DFIR**, Belkasoft (2025)
-- **Architecture 1001 (x86-64) and Debuggers 1011 (WinDbg)**, OpenSecurityTraining2 (2025)
-- **Ethical Hacking Essentials (EHE)**, EC-Council (2025)
-
-<br/>
-
-## 🎯 What I'm looking for
-
-Roles and research in **SOC operations, detection engineering and security automation**, where I can build detections, automate response and keep learning from real incidents. If that sounds like your team, I would love to talk.
+[![ISC2 CC](https://img.shields.io/badge/ISC2-Certified%20in%20Cybersecurity-00A3E0?style=flat-square)](https://www.isc2.org/certifications/cc)
+[![AWS Academy](https://img.shields.io/badge/AWS%20Academy-Microservices%20%26%20CI%2FCD-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)](https://www.credly.com/go/inQbHoI9)
+[![APIsec](https://img.shields.io/badge/APIsec-API%20Security%20Fundamentals-5B3CC4?style=flat-square)](https://www.credly.com/badges/e8878873-3e8a-4ce2-8c4e-90e7bcda274e)
+![Belkasoft](https://img.shields.io/badge/Belkasoft-Windows%20Forensics-D32F2F?style=flat-square)
+![Belkasoft](https://img.shields.io/badge/Belkasoft-BelkaGPT%20for%20DFIR-D32F2F?style=flat-square)
+![OST2](https://img.shields.io/badge/OpenSecurityTraining2-x86--64%20%2B%20WinDbg-1B5E20?style=flat-square)
+![EC-Council](https://img.shields.io/badge/EC--Council-Ethical%20Hacking%20Essentials-E53935?style=flat-square)
 
 <br/>
 
 <div align="center">
 
-### 📫 Let's connect
+### 📫 Let's talk detections
+
+Open to SOC, detection engineering and security automation roles.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abdur--rehman--profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdur-rehman-profile)
 [![Portfolio](https://img.shields.io/badge/Portfolio-abdur--rehman.me-00E5A0?style=flat-square&logo=googlechrome&logoColor=black)](https://abdur-rehman.me)
 [![Email](https://img.shields.io/badge/Email-abdurrehmanprivate%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abdurrehmanprivate@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="" width="100%"/>
 
 </div>
