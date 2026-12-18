@@ -21,9 +21,9 @@ abdur@soc:~$ whoami
 Abdur Rehman, SOC Analyst & Security Engineer, Islamabad
 
 abdur@soc:~$ cat about.txt
-BS Cybersecurity, FAST-NUCES (June 2026).
+BS Cybersecurity, FAST-NUCES.
 I live on the blue-team side: SIEM engineering, detection pipelines,
-SOAR automation and digital forensics. A stint in red teaming taught me
+SOAR automation and digital forensics. Hands-on offensive work taught me
 what attackers actually do, so I build detections around real behaviour.
 
 abdur@soc:~$ ls ~/focus
@@ -153,15 +153,23 @@ Also: a [portfolio site](https://github.com/abdurrehmanprivate/abdurrehmanprivat
 
 <br/>
 
-## 🗺️ Field notes
+## 🧠 Core knowledge
 
-- 🛡️ **LMKR** (Halliburton-affiliated): SOC Analyst Intern, live enterprise alert triage and escalation
-- 📡 **SNSKIES**: SecOps intern on Wazuh and Logstash pipelines, L1 SOC workflows
-- ⚔️ **ITSOLERA**: red teaming intern, pentests and Python recon tooling
-- 🎓 **FAST-NUCES**: lab TA for Networks, Network Security, Forensics and Ethical Hacking, 300+ students mentored, Dean's Honor List twice
+- 🔐 **Cryptography and PKI:** symmetric and asymmetric crypto, hashing, digital signatures, TLS, IPsec and VPNs
+- 🌐 **Network traffic analysis:** packet capture with Wireshark and Scapy, firewalls, ACLs, DoS and MITM attack patterns
+- 🎯 **Attack frameworks:** MITRE ATT&CK, the Cyber Kill Chain, OSINT and reconnaissance, vulnerability analysis
+- 🧬 **Digital forensics:** data acquisition, NTFS and MFT analysis, Windows registry, data-hiding techniques, evidence validation
+- 🔩 **Low-level and reverse engineering:** x86 assembly, stack and memory behaviour, debugging, malware analysis
+- ⚙️ **Systems:** OS internals (processes, threads, IPC, synchronization), parallel and distributed computing, algorithms and data structures
+- ⛓️ **Blockchain security:** smart contracts, consensus, privacy-preserving design
+
+<div align="center">
+
+🎓 Lab TA for networks, network security, forensics and ethical hacking, mentoring 300+ students &nbsp;|&nbsp; 🏆 Dean's Honor List
+
+</div>
 
 <br/>
-
 ## 🏅 Certified
 
 [![ISC2 CC](https://img.shields.io/badge/ISC2-Certified%20in%20Cybersecurity-00A3E0?style=flat-square)](https://www.isc2.org/certifications/cc)
@@ -178,7 +186,7 @@ Also: a [portfolio site](https://github.com/abdurrehmanprivate/abdurrehmanprivat
 
 ### 📫 Let's talk detections
 
-Open to SOC, detection engineering and security automation roles.
+Always up for a conversation about detection engineering, security automation and DFIR.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abdur--rehman--profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdur-rehman-profile)
 [![Portfolio](https://img.shields.io/badge/Portfolio-abdur--rehman.me-00E5A0?style=flat-square&logo=googlechrome&logoColor=black)](https://abdur-rehman.me)
